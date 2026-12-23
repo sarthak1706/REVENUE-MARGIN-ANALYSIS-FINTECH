@@ -149,18 +149,24 @@ The ER diagram was created using MySQL Workbench to understand the database stru
 REVENUE-MARGIN-ANALYSIS-FINTECH/
 │
 ├── Dataset/
+│   ├── borrowers.csv
+│   ├── field_partner.csv
+│   ├── lender.csv
+│   ├── loan.csv
+│   ├── loan_finance.csv
+│   └── repayments.csv
 │
 ├── SQL/
-│   ├── Query_01_Overall_Revenue_and_Profit_Analysis.sql
-│   ├── Query_02_Monthly_Revenue_Analysis.sql
-│   ├── Query_03_Month_over_Month_Revenue_Growth.sql
-│   ├── Query_04_Sector_Wise_Revenue_and_Profitability.sql
-│   ├── Query_05_Lender_Performance_Analysis.sql
-│   ├── Query_06_Field_Partner_Performance_Analysis.sql
-│   ├── Query_07_Loan_Repayment_Status_Analysis.sql
-│   ├── Query_08_Late_Repayment_Percentage_by_Sector.sql
-│   ├── Query_09_Borrower_Repayment_Performance.sql
-│   └── Query_10_Field_Partner_Repayment_Performance.sql
+│   ├── 01_Overall_Revenue_and_Profit_Analysis.sql
+│   ├── 02_Monthly_Revenue_Analysis.sql
+│   ├── 03_Month_over_Month_Revenue_Growth.sql
+│   ├── 04_Sector_Wise_Revenue_and_Profitability.sql
+│   ├── 05_Lender_Performance_Analysis.sql
+│   ├── 06_Field_Partner_Performance_Analysis.sql
+│   ├── 07_Loan_Repayment_Status_Analysis.sql
+│   ├── 08_Late_Repayment_Percentage_by_Sector.sql
+│   ├── 09_Borrower_Repayment_Performance.sql
+│   └── 10_Field_Partner_Repayment_Performance.sql
 │
 ├── FinTech_Statistical_Analysis.ipynb
 ├── Finetech_ER_Diagram.mwb
